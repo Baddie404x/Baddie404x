@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="arooj, cyber security" width="100%">
+<img src="./banner2.svg" alt="arooj, cyber security" width="100%">
 
 <img src="./terminal.svg" alt="terminal: whoami, education, interests" width="90%">
 
